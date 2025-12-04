@@ -1,0 +1,1157 @@
+{
+  "9836134e-b892-4283-b6b2-78b5acf3ed45": {
+    "asset": 1764848820044,
+    "meta": 1764851766687,
+    "relativePath": "effects"
+  },
+  "f8e6b000-5643-4b86-9080-aa680ce1f599": {
+    "asset": 1764848820103,
+    "meta": 1764851766689,
+    "relativePath": "image"
+  },
+  "5c3eedba-6c41-4c0c-9ba7-d91f813cbd1c": {
+    "asset": 1764848820108,
+    "meta": 1764851766691,
+    "relativePath": "materials"
+  },
+  "fc09f9bd-2cce-4605-b630-8145ef809ed6": {
+    "asset": 1764848820113,
+    "meta": 1764851766692,
+    "relativePath": "misc"
+  },
+  "db019bf7-f71c-4111-98cf-918ea180cb48": {
+    "asset": 1764848820130,
+    "meta": 1764851766693,
+    "relativePath": "model"
+  },
+  "f6e6dd15-71d1-4ffe-ace7-24fd39942c05": {
+    "asset": 1764848820134,
+    "meta": 1764851766694,
+    "relativePath": "obsolete"
+  },
+  "f743d2b6-b7ea-4c14-a55b-547ed4d0a045": {
+    "asset": 1764848820139,
+    "meta": 1764851766696,
+    "relativePath": "particle"
+  },
+  "ae6c6c98-11e4-452f-8758-75f5c6a56e83": {
+    "asset": 1764848820192,
+    "meta": 1764851766697,
+    "relativePath": "prefab"
+  },
+  "d8afc78c-4eac-4a9f-83dd-67bc70344d33": {
+    "asset": 1764848820220,
+    "meta": 1764851766698,
+    "relativePath": "resources"
+  },
+  "abc2cb62-7852-4525-a90d-d474487b88f2": {
+    "asset": 1764848820030,
+    "meta": 1764851766864,
+    "relativePath": "effects\\builtin-phong.effect"
+  },
+  "e2f00085-c597-422d-9759-52c360279106": {
+    "asset": 1764848820034,
+    "meta": 1764851766954,
+    "relativePath": "effects\\builtin-toon.effect"
+  },
+  "430eccbf-bf2c-4e6e-8c0c-884bbb487f32": {
+    "asset": 1764848820036,
+    "meta": 1764851766974,
+    "relativePath": "effects\\__builtin-editor-gizmo-line.effect"
+  },
+  "6c5cf6e1-b044-4eac-9431-835644d57381": {
+    "asset": 1764848820039,
+    "meta": 1764851766983,
+    "relativePath": "effects\\__builtin-editor-gizmo-unlit.effect"
+  },
+  "115286d1-2e10-49ee-aab4-341583f607e8": {
+    "asset": 1764848820043,
+    "meta": 1764851767021,
+    "relativePath": "effects\\__builtin-editor-gizmo.effect"
+  },
+  "e39e96e6-6f6e-413f-bcf1-ac7679bb648a": {
+    "asset": 1764848820127,
+    "meta": 1764851767107,
+    "relativePath": "model\\prefab"
+  },
+  "e851e89b-faa2-4484-bea6-5c01dd9f06e2": {
+    "asset": 1764848820050,
+    "meta": 1764851767080,
+    "relativePath": "image\\default_btn_normal.png"
+  },
+  "d81ec8ad-247c-4e62-aa3c-d35c4193c7af": {
+    "asset": 1764848820060,
+    "meta": 1764851767084,
+    "relativePath": "image\\default_panel.png"
+  },
+  "71561142-4c83-4933-afca-cb7a17f67053": {
+    "asset": 1764848820049,
+    "meta": 1764851767086,
+    "relativePath": "image\\default_btn_disabled.png"
+  },
+  "600301aa-3357-4a10-b086-84f011fa32ba": {
+    "asset": 1764848820047,
+    "meta": 1764851767089,
+    "relativePath": "image\\default-particle.png"
+  },
+  "edd215b9-2796-4a05-aaf5-81f96c9281ce": {
+    "asset": 1764848820058,
+    "meta": 1764851767098,
+    "relativePath": "image\\default_editbox_bg.png"
+  },
+  "b43ff3c2-02bb-4874-81f7-f2dea6970f18": {
+    "asset": 1764848820052,
+    "meta": 1764851767102,
+    "relativePath": "image\\default_btn_pressed.png"
+  },
+  "567dcd80-8bf4-4535-8a5a-313f1caf078a": {
+    "asset": 1764848820068,
+    "meta": 1764851767106,
+    "relativePath": "image\\default_radio_button_off.png"
+  },
+  "99170b0b-d210-46f1-b213-7d9e3f23098a": {
+    "asset": 1764848820066,
+    "meta": 1764851767109,
+    "relativePath": "image\\default_progressbar_bg.png"
+  },
+  "0291c134-b3da-4098-b7b5-e397edbe947f": {
+    "asset": 1764848820074,
+    "meta": 1764851767451,
+    "relativePath": "image\\default_scrollbar.png"
+  },
+  "9d60001f-b5f4-4726-a629-2659e3ded0b8": {
+    "asset": 1764848820069,
+    "meta": 1764851767454,
+    "relativePath": "image\\default_radio_button_on.png"
+  },
+  "c4480a0a-6ac5-443f-8b40-361a14257fc8": {
+    "asset": 1764848820107,
+    "meta": 1764851767877,
+    "relativePath": "materials\\builtin-phong.mtl"
+  },
+  "897ef7a1-4860-4f64-968d-f5924b18668a": {
+    "asset": 1764848820142,
+    "meta": 1764851767481,
+    "relativePath": "prefab\\2d-camera.prefab"
+  },
+  "cfef78f1-c8df-49b7-8ed0-4c953ace2621": {
+    "asset": 1764848820062,
+    "meta": 1764851767456,
+    "relativePath": "image\\default_progressbar.png"
+  },
+  "70d7cdb0-04cd-41bb-9480-c06a4785f386": {
+    "asset": 1764848820143,
+    "meta": 1764851767484,
+    "relativePath": "prefab\\3d-camera.prefab"
+  },
+  "a3ee0214-b432-4865-9666-4a3211814282": {
+    "asset": 1764848820168,
+    "meta": 1764851767487,
+    "relativePath": "prefab\\light"
+  },
+  "d6d3ca85-4681-47c1-b5dd-d036a9d39ea2": {
+    "asset": 1764848820079,
+    "meta": 1764851767459,
+    "relativePath": "image\\default_scrollbar_vertical.png"
+  },
+  "70bbeb73-6dc2-4ee4-8faf-76b3a0e34ec4": {
+    "asset": 1764848820145,
+    "meta": 1764851767488,
+    "relativePath": "prefab\\3d-particle.prefab"
+  },
+  "ed88f13d-fcad-4848-aa35-65a2cb973584": {
+    "asset": 1764848820146,
+    "meta": 1764851767492,
+    "relativePath": "prefab\\3d-stage.prefab"
+  },
+  "617323dd-11f4-4dd3-8eec-0caf6b3b45b9": {
+    "asset": 1764848820081,
+    "meta": 1764851767463,
+    "relativePath": "image\\default_scrollbar_vertical_bg.png"
+  },
+  "2c937608-2562-40ea-b264-7395df6f0cea": {
+    "asset": 1764848820151,
+    "meta": 1764851767496,
+    "relativePath": "prefab\\canvas.prefab"
+  },
+  "972b9a4d-47ee-4c74-b5c3-61d8a69bc29f": {
+    "asset": 1764848820149,
+    "meta": 1764851767499,
+    "relativePath": "prefab\\button.prefab"
+  },
+  "4bab67cb-18e6-4099-b840-355f0473f890": {
+    "asset": 1764848820077,
+    "meta": 1764851767465,
+    "relativePath": "image\\default_scrollbar_bg.png"
+  },
+  "61aeb05b-3b32-452b-8eed-2b76deeed554": {
+    "asset": 1764848820153,
+    "meta": 1764851767500,
+    "relativePath": "prefab\\editbox.prefab"
+  },
+  "27756ebb-3d33-44b0-9b96-e858fadd4dd4": {
+    "asset": 1764848820155,
+    "meta": 1764851767504,
+    "relativePath": "prefab\\label.prefab"
+  },
+  "6e056173-d285-473c-b206-40a7fff5386e": {
+    "asset": 1764848820083,
+    "meta": 1764851767468,
+    "relativePath": "image\\default_sprite.png"
+  },
+  "785a442c-3ceb-45be-a46e-7317f625f3b9": {
+    "asset": 1764848820157,
+    "meta": 1764851767508,
+    "relativePath": "prefab\\layout.prefab"
+  },
+  "ca8401fe-ad6e-41a8-bd46-8e3e4e9945be": {
+    "asset": 1764848820169,
+    "meta": 1764851767512,
+    "relativePath": "prefab\\pageview.prefab"
+  },
+  "0275e94c-56a7-410f-bd1a-fc7483f7d14a": {
+    "asset": 1764848820091,
+    "meta": 1764851767473,
+    "relativePath": "image\\default_sprite_splash.png"
+  },
+  "5965ffac-69da-4b55-bcde-9225d0613c28": {
+    "asset": 1764848820173,
+    "meta": 1764851767515,
+    "relativePath": "prefab\\progressBar.prefab"
+  },
+  "cd33edea-55f5-46c2-958d-357a01384a36": {
+    "asset": 1764848820171,
+    "meta": 1764851767518,
+    "relativePath": "prefab\\particlesystem.prefab"
+  },
+  "4a37dd57-78cd-4cec-aad4-f11a73d12b63": {
+    "asset": 1764848820175,
+    "meta": 1764851767521,
+    "relativePath": "prefab\\richtext.prefab"
+  },
+  "0004d1cf-a0ad-47d8-ab17-34d3db9d35a3": {
+    "asset": 1764848820178,
+    "meta": 1764851767524,
+    "relativePath": "prefab\\slider.prefab"
+  },
+  "32044bd2-481f-4cf1-a656-e2b2fb1594eb": {
+    "asset": 1764848820177,
+    "meta": 1764851767527,
+    "relativePath": "prefab\\scrollview.prefab"
+  },
+  "96083d03-c332-4a3f-9386-d03e2d19e8ee": {
+    "asset": 1764848820181,
+    "meta": 1764851767536,
+    "relativePath": "prefab\\sprite.prefab"
+  },
+  "294c1663-4adf-4a1e-a795-53808011a38a": {
+    "asset": 1764848820220,
+    "meta": 1764851767553,
+    "relativePath": "resources\\effects"
+  },
+  "bbee2217-c261-49bd-a8ce-708d6bcc3500": {
+    "asset": 1764848820233,
+    "meta": 1764851767556,
+    "relativePath": "resources\\materials"
+  },
+  "1f55e3be-b89b-4b79-88de-47fd31018044": {
+    "asset": 1764848820182,
+    "meta": 1764851767558,
+    "relativePath": "prefab\\sprite_splash.prefab"
+  },
+  "7de03a80-4457-438d-95a7-3e7cdffd6086": {
+    "asset": 1764848820183,
+    "meta": 1764851767561,
+    "relativePath": "prefab\\tiledmap.prefab"
+  },
+  "0e42ba95-1fa1-46aa-b2cf-143cd1bcee2c": {
+    "asset": 1764848820184,
+    "meta": 1764851767564,
+    "relativePath": "prefab\\tiledtile.prefab"
+  },
+  "0d784963-d024-4ea6-a7db-03be0ad63010": {
+    "asset": 1764848820186,
+    "meta": 1764851767565,
+    "relativePath": "prefab\\toggle.prefab"
+  },
+  "2be36297-9abb-4fee-8049-9ed5e271da8a": {
+    "asset": 1764848820112,
+    "meta": 1764851767567,
+    "relativePath": "misc\\default_video.mp4"
+  },
+  "c25b9d50-c8fc-4d27-beeb-6e7c1f2e5c0f": {
+    "asset": 1764848820096,
+    "meta": 1764851767552,
+    "relativePath": "image\\default_toggle_disabled.png"
+  },
+  "bf0a434c-84dd-4a8e-a08a-7a36f180cc75": {
+    "asset": 1764848820187,
+    "meta": 1764851767573,
+    "relativePath": "prefab\\toggleContainer.prefab"
+  },
+  "232d2782-c4bd-4bb4-9e01-909f03d6d3b9": {
+    "asset": 1764848820190,
+    "meta": 1764851767575,
+    "relativePath": "prefab\\videoplayer.prefab"
+  },
+  "d29077ba-1627-4a72-9579-7b56a235340c": {
+    "asset": 1764848820098,
+    "meta": 1764851767555,
+    "relativePath": "image\\default_toggle_normal.png"
+  },
+  "d1b8be49-b0a0-435c-83b7-552bed4bbe35": {
+    "asset": 1764848820189,
+    "meta": 1764851767578,
+    "relativePath": "prefab\\toggleGroup.prefab"
+  },
+  "30682f87-9f0d-4f17-8a44-72863791461b": {
+    "asset": 1764848820197,
+    "meta": 1764851767592,
+    "relativePath": "resources\\effects\\builtin-2d-graphics.effect"
+  },
+  "144c3297-af63-49e8-b8ef-1cfa29b3be28": {
+    "asset": 1764848820201,
+    "meta": 1764851767604,
+    "relativePath": "resources\\effects\\builtin-2d-gray-sprite.effect"
+  },
+  "f18742d7-56d2-4eb5-ae49-2d9d710b37c8": {
+    "asset": 1764848820207,
+    "meta": 1764851767615,
+    "relativePath": "resources\\effects\\builtin-2d-label.effect"
+  },
+  "b181c1e4-0a72-4a91-bfb0-ae6f36ca60bd": {
+    "asset": 1764848820100,
+    "meta": 1764851767568,
+    "relativePath": "image\\default_toggle_pressed.png"
+  },
+  "0e93aeaa-0b53-4e40-b8e0-6268b4e07bd7": {
+    "asset": 1764848820210,
+    "meta": 1764851767627,
+    "relativePath": "resources\\effects\\builtin-2d-spine.effect"
+  },
+  "2874f8dd-416c-4440-81b7-555975426e93": {
+    "asset": 1764848820212,
+    "meta": 1764851767636,
+    "relativePath": "resources\\effects\\builtin-2d-sprite.effect"
+  },
+  "73a0903d-d80e-4e3c-aa67-f999543c08f5": {
+    "asset": 1764848820093,
+    "meta": 1764851767570,
+    "relativePath": "image\\default_toggle_checkmark.png"
+  },
+  "829a282c-b049-4019-bd38-5ace8d8a6417": {
+    "asset": 1764848820214,
+    "meta": 1764851767713,
+    "relativePath": "resources\\effects\\builtin-3d-particle.effect"
+  },
+  "8c5001fd-07ee-4a4b-a8a0-63e15195e94d": {
+    "asset": 1764848820192,
+    "meta": 1764851767715,
+    "relativePath": "prefab\\webview.prefab"
+  },
+  "2a7c0036-e0b3-4fe1-8998-89a54b8a2bec": {
+    "asset": 1764848820216,
+    "meta": 1764851767737,
+    "relativePath": "resources\\effects\\builtin-3d-trail.effect"
+  },
+  "c0040c95-c57f-49cd-9cbc-12316b73d0d4": {
+    "asset": 1764848820217,
+    "meta": 1764851767753,
+    "relativePath": "resources\\effects\\builtin-clear-stencil.effect"
+  },
+  "6d91e591-4ce0-465c-809f-610ec95019c6": {
+    "asset": 1764848820218,
+    "meta": 1764851767771,
+    "relativePath": "resources\\effects\\builtin-unlit.effect"
+  },
+  "d0a82d39-bede-46c4-b698-c81ff0dedfff": {
+    "asset": 1764848820139,
+    "meta": 1764851767579,
+    "relativePath": "particle\\atom.png"
+  },
+  "fe1417b6-fe6b-46a4-ae7c-9fd331f33a2a": {
+    "asset": 1764848820118,
+    "meta": 1764851767775,
+    "relativePath": "model\\prefab\\capsule.prefab"
+  },
+  "b5fc2cf2-7942-483d-be1f-bbeadc4714ad": {
+    "asset": 1764848820120,
+    "meta": 1764851767779,
+    "relativePath": "model\\prefab\\cone.prefab"
+  },
+  "a87cc147-01b2-43f8-8e42-a7ca90b0c757": {
+    "asset": 1764848820116,
+    "meta": 1764851767780,
+    "relativePath": "model\\prefab\\box.prefab"
+  },
+  "8a96b965-2dc0-4e03-aa90-3b79cb93b5b4": {
+    "asset": 1764848820134,
+    "meta": 1764851767594,
+    "relativePath": "obsolete\\atom.png"
+  },
+  "6c9ef10d-b479-420b-bfe6-39cdda6a8ae0": {
+    "asset": 1764848820124,
+    "meta": 1764851767782,
+    "relativePath": "model\\prefab\\quad.prefab"
+  },
+  "2d9a4b85-b0ab-4c46-84c5-18f393ab2058": {
+    "asset": 1764848820126,
+    "meta": 1764851767786,
+    "relativePath": "model\\prefab\\sphere.prefab"
+  },
+  "de510076-056b-484f-b94c-83bef217d0e1": {
+    "asset": 1764848820127,
+    "meta": 1764851767789,
+    "relativePath": "model\\prefab\\torus.prefab"
+  },
+  "1c5e4038-953a-44c2-b620-0bbfc6170477": {
+    "asset": 1764848820122,
+    "meta": 1764851767792,
+    "relativePath": "model\\prefab\\cylinder.prefab"
+  },
+  "3f376125-a699-40ca-ad05-04d662eaa1f2": {
+    "asset": 1764848820123,
+    "meta": 1764851767795,
+    "relativePath": "model\\prefab\\plane.prefab"
+  },
+  "61906da3-7003-4bda-9abc-5769c76faee4": {
+    "asset": 1764848820160,
+    "meta": 1764851767797,
+    "relativePath": "prefab\\light\\ambient.prefab"
+  },
+  "ddb99b39-7004-47cd-9705-751905c43c46": {
+    "asset": 1764848820162,
+    "meta": 1764851767802,
+    "relativePath": "prefab\\light\\directional.prefab"
+  },
+  "0cf30284-9073-46bc-9eba-e62b69dbbff3": {
+    "asset": 1764848820164,
+    "meta": 1764851767804,
+    "relativePath": "prefab\\light\\point.prefab"
+  },
+  "f5331fd2-bf42-4ee3-a3fd-3e1657600eff": {
+    "asset": 1764848820167,
+    "meta": 1764851767806,
+    "relativePath": "prefab\\light\\spot.prefab"
+  },
+  "6f801092-0c37-4f30-89ef-c8d960825b36": {
+    "asset": 1764848820221,
+    "meta": 1764851767909,
+    "relativePath": "resources\\materials\\builtin-2d-base.mtl"
+  },
+  "3a7bb79f-32fd-422e-ada2-96f518fed422": {
+    "asset": 1764848820223,
+    "meta": 1764851767910,
+    "relativePath": "resources\\materials\\builtin-2d-gray-sprite.mtl"
+  },
+  "a153945d-2511-4c14-be7b-05d242f47d57": {
+    "asset": 1764848820222,
+    "meta": 1764851767911,
+    "relativePath": "resources\\materials\\builtin-2d-graphics.mtl"
+  },
+  "7afd064b-113f-480e-b793-8817d19f63c3": {
+    "asset": 1764848820226,
+    "meta": 1764851767912,
+    "relativePath": "resources\\materials\\builtin-2d-spine.mtl"
+  },
+  "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432": {
+    "asset": 1764848820228,
+    "meta": 1764851767914,
+    "relativePath": "resources\\materials\\builtin-2d-sprite.mtl"
+  },
+  "e02d87d4-e599-4d16-8001-e14891ac6506": {
+    "asset": 1764848820225,
+    "meta": 1764851767915,
+    "relativePath": "resources\\materials\\builtin-2d-label.mtl"
+  },
+  "432fa09c-cf03-4cff-a186-982604408a07": {
+    "asset": 1764848820230,
+    "meta": 1764851767917,
+    "relativePath": "resources\\materials\\builtin-3d-particle.mtl"
+  },
+  "cf7e0bb8-a81c-44a9-ad79-d28d43991032": {
+    "asset": 1764848820232,
+    "meta": 1764851767918,
+    "relativePath": "resources\\materials\\builtin-clear-stencil.mtl"
+  },
+  "2a296057-247c-4a1c-bbeb-0548b6c98650": {
+    "asset": 1764848820232,
+    "meta": 1764851767919,
+    "relativePath": "resources\\materials\\builtin-unlit.mtl"
+  },
+  "466d4f9b-e5f4-4ea8-85d5-3c6e9a65658a": {
+    "asset": 1764848820230,
+    "meta": 1764851767920,
+    "relativePath": "resources\\materials\\builtin-3d-trail.mtl"
+  },
+  "b8223619-7e38-47c4-841f-9160c232495a": {
+    "asset": 1764848820132,
+    "meta": 1764851767982,
+    "relativePath": "obsolete\\atom.plist"
+  },
+  "b2687ac4-099e-403c-a192-ff477686f4f5": {
+    "asset": 1764848820138,
+    "meta": 1764851767983,
+    "relativePath": "particle\\atom.plist"
+  },
+  "954fec8b-cd16-4bb9-a3b7-7719660e7558": {
+    "asset": 1764848820129,
+    "meta": 1764851771665,
+    "relativePath": "model\\primitives.fbx"
+  },
+  "e764120d-ca29-4c78-9f6d-0e3530b56360": {
+    "asset": 1764851771675,
+    "meta": 1764851771809,
+    "relativePath": "migration"
+  },
+  "ab21ffda-a437-43b0-a010-13619c0be0c1": {
+    "asset": 1764843661166,
+    "meta": 1764851771810,
+    "relativePath": "resources"
+  },
+  "a9bfa434-fbdd-4111-8bc3-ec5afe8b0c54": {
+    "asset": 1764843661170,
+    "meta": 1764851771812,
+    "relativePath": "scenes"
+  },
+  "95453cb7-743c-4705-85e0-2923399d767d": {
+    "asset": 1764843661191,
+    "meta": 1764851771813,
+    "relativePath": "scripts"
+  },
+  "cbde4a96-8b81-4035-8eee-14f63ee48a81": {
+    "asset": 1764851765683,
+    "meta": 1764851771857,
+    "relativePath": "migration\\use_v2.0.x_cc.Toggle_event.js"
+  },
+  "6d7a950f-5478-42a4-b8a6-249043bfea9a": {
+    "asset": 1764843661128,
+    "meta": 1764851771860,
+    "relativePath": "resources\\font"
+  },
+  "51ce1f91-376b-4a92-942b-4291568c3f61": {
+    "asset": 1764843661164,
+    "meta": 1764851771870,
+    "relativePath": "resources\\sound"
+  },
+  "2ab1d813-9530-4109-b681-27634fbfceaf": {
+    "asset": 1764843661118,
+    "meta": 1764851771872,
+    "relativePath": "resources\\UI"
+  },
+  "a4c0cd8d-d40e-4feb-bae1-bdf1f5c4a2f0": {
+    "asset": 1764843661173,
+    "meta": 1764851771875,
+    "relativePath": "scripts\\data"
+  },
+  "5d9dfd0d-ee09-4160-9dee-9da581da653f": {
+    "asset": 1764843661173,
+    "meta": 1764851771876,
+    "relativePath": "scripts\\defines.js"
+  },
+  "7566b813-99eb-41b8-9285-96f7aa97b816": {
+    "asset": 1764843661177,
+    "meta": 1764851771878,
+    "relativePath": "scripts\\gameScene"
+  },
+  "f5099460-483d-4af5-a16d-e74eabc237ac": {
+    "asset": 1764843661180,
+    "meta": 1764851771879,
+    "relativePath": "scripts\\hallscene"
+  },
+  "869d288c-be5f-4f6e-80b4-9641a7403daf": {
+    "asset": 1764843661184,
+    "meta": 1764851771880,
+    "relativePath": "scripts\\lib"
+  },
+  "b168ab65-7b5b-49a7-a82d-0fd5c0d1da93": {
+    "asset": 1764843661141,
+    "meta": 1764851773385,
+    "relativePath": "resources\\main_scene.plist"
+  },
+  "df923918-5a67-44dd-8816-dbd7538e3616": {
+    "asset": 1764843661186,
+    "meta": 1764851771881,
+    "relativePath": "scripts\\loginscene"
+  },
+  "4e766df2-6e55-49e2-b48f-1943368ec005": {
+    "asset": 1764851771890,
+    "meta": 1764851771893,
+    "relativePath": "scenes\\gameScene.fire"
+  },
+  "d96676ad-a9d0-4721-beb4-03aedb941f4b": {
+    "asset": 1764843661186,
+    "meta": 1764851771969,
+    "relativePath": "scripts\\mygolbal.js"
+  },
+  "347f62d6-8f34-42dc-981d-a0459890e888": {
+    "asset": 1764851771970,
+    "meta": 1764851771972,
+    "relativePath": "scenes\\loginScene.fire"
+  },
+  "d003e54a-8869-4764-abae-17a0b798854d": {
+    "asset": 1764843661191,
+    "meta": 1764851771972,
+    "relativePath": "scripts\\prefabs"
+  },
+  "1931c8f8-1c0b-4cbf-a901-ead7f03073eb": {
+    "asset": 1764851771975,
+    "meta": 1764851771977,
+    "relativePath": "scenes\\hallScene.fire"
+  },
+  "43a59cb6-6a68-4ec3-bb37-5a523d491405": {
+    "asset": 1764843661192,
+    "meta": 1764851771978,
+    "relativePath": "scripts\\util"
+  },
+  "e0839464-b2d6-459a-a545-3df5cb3d050f": {
+    "asset": 1764843661127,
+    "meta": 1764851773391,
+    "relativePath": "resources\\font\\matchTxt.fnt"
+  },
+  "c40482c9-49ab-4782-b37c-409c41d11f78": {
+    "asset": 1764843661122,
+    "meta": 1764851772075,
+    "relativePath": "resources\\bg_login.jpg"
+  },
+  "33244764-193c-419a-aa43-a687a90a069d": {
+    "asset": 1764843661129,
+    "meta": 1764851772081,
+    "relativePath": "resources\\hall_logo_pic.png"
+  },
+  "523e0cb4-1010-4593-81a3-a6a00585706f": {
+    "asset": 1764843661164,
+    "meta": 1764851772083,
+    "relativePath": "resources\\table_bg_1.jpg"
+  },
+  "7442c723-832a-41ff-bbac-e554b3053093": {
+    "asset": 1764843661166,
+    "meta": 1764851772087,
+    "relativePath": "resources\\table_bg_2.jpg"
+  },
+  "ed52878d-ab93-4673-bed9-7c1e95b11a6e": {
+    "asset": 1764843661128,
+    "meta": 1764851772096,
+    "relativePath": "resources\\font\\matchTxt_0.png"
+  },
+  "07c384bc-9a23-4b07-a9ba-9c9387d19e16": {
+    "asset": 1764843661138,
+    "meta": 1764851772102,
+    "relativePath": "resources\\logo_dengdai.png"
+  },
+  "0e8b2659-8062-4e2c-8b2c-395f967d3c47": {
+    "asset": 1764843661136,
+    "meta": 1764851772118,
+    "relativePath": "resources\\loading_bg.png"
+  },
+  "9cdaa3e3-b0d8-443e-b50d-865ba3d41416": {
+    "asset": 1764843661140,
+    "meta": 1764851772126,
+    "relativePath": "resources\\mahjong_table.jpg"
+  },
+  "91dcb225-d4dc-4c02-ac52-a49f7897f033": {
+    "asset": 1764843661131,
+    "meta": 1764851772133,
+    "relativePath": "resources\\join_bk.png"
+  },
+  "c00adf3b-60e7-47be-9c66-3c8bd6f56157": {
+    "asset": 1764843661121,
+    "meta": 1764851772135,
+    "relativePath": "resources\\bg2.png"
+  },
+  "3809ce92-3b44-48b9-a72c-a796865807c9": {
+    "asset": 1764843661125,
+    "meta": 1764851772145,
+    "relativePath": "resources\\creatroom_bg.png"
+  },
+  "cfe696a4-eac1-4343-ac74-b824d2762c50": {
+    "asset": 1764843661077,
+    "meta": 1764851772188,
+    "relativePath": "resources\\UI\\button"
+  },
+  "d59eded9-acfa-4ad9-92f8-5b7d065affc6": {
+    "asset": 1764843661084,
+    "meta": 1764851772192,
+    "relativePath": "resources\\UI\\card"
+  },
+  "77d50a63-2b6b-47a4-b952-419acf9fee97": {
+    "asset": 1764843661065,
+    "meta": 1764851772153,
+    "relativePath": "resources\\UI\\btnready.png"
+  },
+  "d3e16fbd-0426-4ff8-83bc-f4681e084bd9": {
+    "asset": 1764843661056,
+    "meta": 1764851772159,
+    "relativePath": "resources\\UI\\btn_ traveler.png"
+  },
+  "80ae8cf7-c2e1-40f7-a96b-3c9b7f101f97": {
+    "asset": 1764843661057,
+    "meta": 1764851772162,
+    "relativePath": "resources\\UI\\btn_create_room.png"
+  },
+  "411884e8-fb38-4089-b327-bc644f1948df": {
+    "asset": 1764843661058,
+    "meta": 1764851772164,
+    "relativePath": "resources\\UI\\btn_enter_room.png"
+  },
+  "8a8263be-e6f2-4a67-9be1-becddc2787f2": {
+    "asset": 1764843661147,
+    "meta": 1764851772173,
+    "relativePath": "resources\\main_scene.png"
+  },
+  "179cdda7-9831-4e8a-8332-e273a508c3da": {
+    "asset": 1764843661059,
+    "meta": 1764851772183,
+    "relativePath": "resources\\UI\\btn_happy_2.png"
+  },
+  "bd1ce7a4-1f72-43d6-83e4-a19454da308a": {
+    "asset": 1764843661094,
+    "meta": 1764851772218,
+    "relativePath": "resources\\UI\\headimage"
+  },
+  "907f576c-5eff-48a7-8943-19b3795e4f18": {
+    "asset": 1764843661059,
+    "meta": 1764851772186,
+    "relativePath": "resources\\UI\\btn_happy_3.png"
+  },
+  "c52714a1-04fc-4fbe-83f1-186674b27f01": {
+    "asset": 1764843661061,
+    "meta": 1764851772195,
+    "relativePath": "resources\\UI\\btn_happy_4.png"
+  },
+  "cda3c727-f71a-4e7a-9d46-d7567304229c": {
+    "asset": 1764843661063,
+    "meta": 1764851772196,
+    "relativePath": "resources\\UI\\btn_return_room.png"
+  },
+  "0d2c27c5-cddf-4e78-ad1b-f3c8ddf164b5": {
+    "asset": 1764843661062,
+    "meta": 1764851772197,
+    "relativePath": "resources\\UI\\btn_happy_5.png"
+  },
+  "de38c825-0d2d-47d2-b3ad-7c1ad1c906c0": {
+    "asset": 1764843661064,
+    "meta": 1764851772211,
+    "relativePath": "resources\\UI\\btn_weixin.png"
+  },
+  "f19c8527-3dd6-4dad-9d03-8b34a41c1b13": {
+    "asset": 1764843661086,
+    "meta": 1764851772218,
+    "relativePath": "resources\\UI\\check_mark.png"
+  },
+  "edccb115-8935-404f-8634-0733c4e416dc": {
+    "asset": 1764843661088,
+    "meta": 1764851772222,
+    "relativePath": "resources\\UI\\frame_vip.png"
+  },
+  "34625300-5112-4c68-b3e5-1e569f81b840": {
+    "asset": 1764843661087,
+    "meta": 1764851772225,
+    "relativePath": "resources\\UI\\fangzhu.png"
+  },
+  "21ffd0ae-5830-4472-9a77-f3bb9649a0c6": {
+    "asset": 1764843661055,
+    "meta": 1764851772227,
+    "relativePath": "resources\\UI\\bt_start_0.png"
+  },
+  "44699673-03f6-4486-95ae-c6a8048053d9": {
+    "asset": 1764843661088,
+    "meta": 1764851772229,
+    "relativePath": "resources\\UI\\gameplay_OffLine.png"
+  },
+  "374467c4-ecb3-414d-a3af-3e760a1960c9": {
+    "asset": 1764843661094,
+    "meta": 1764851772250,
+    "relativePath": "resources\\UI\\img_loginlist_login_close.png"
+  },
+  "c59d53f7-1f59-4bf4-9a32-acb34b7d0c9f": {
+    "asset": 1764843661089,
+    "meta": 1764851772252,
+    "relativePath": "resources\\UI\\gray_ready.png"
+  },
+  "6f565816-9979-4ee0-a223-3ff124a98d03": {
+    "asset": 1764843661105,
+    "meta": 1764851772256,
+    "relativePath": "resources\\UI\\joininputBg.png"
+  },
+  "6cdd587a-9fc4-4081-a5fa-5053e01211b4": {
+    "asset": 1764843661095,
+    "meta": 1764851772259,
+    "relativePath": "resources\\UI\\join_1.png"
+  },
+  "b1ff0106-5586-4d51-a024-019fd3a936bc": {
+    "asset": 1764843661097,
+    "meta": 1764851772262,
+    "relativePath": "resources\\UI\\join_2.png"
+  },
+  "2ec5ea12-10df-4734-8644-12312d733894": {
+    "asset": 1764843661095,
+    "meta": 1764851772263,
+    "relativePath": "resources\\UI\\join_0.png"
+  },
+  "e523f91c-b5c3-43a9-a5c7-b62eccf8d65a": {
+    "asset": 1764843661097,
+    "meta": 1764851772280,
+    "relativePath": "resources\\UI\\join_3.png"
+  },
+  "075355de-98c4-46b3-bbfb-aaa79e819a33": {
+    "asset": 1764843661102,
+    "meta": 1764851772285,
+    "relativePath": "resources\\UI\\join_8.png"
+  },
+  "fdf6537d-f955-49d5-a2cf-796bd3096185": {
+    "asset": 1764843661100,
+    "meta": 1764851772288,
+    "relativePath": "resources\\UI\\join_5.png"
+  },
+  "e3a145fb-b8ee-44b3-bf91-3d38075cee8f": {
+    "asset": 1764843661098,
+    "meta": 1764851772290,
+    "relativePath": "resources\\UI\\join_4.png"
+  },
+  "122b7e95-d673-44ad-a768-d5f1023c21ab": {
+    "asset": 1764843661101,
+    "meta": 1764851772294,
+    "relativePath": "resources\\UI\\join_6.png"
+  },
+  "3eb84f51-bb81-4574-b0a6-315070812557": {
+    "asset": 1764843661101,
+    "meta": 1764851772295,
+    "relativePath": "resources\\UI\\join_7.png"
+  },
+  "9c7c7c17-b4cf-45df-9d4c-7919fa6c42d2": {
+    "asset": 1764843661102,
+    "meta": 1764851772312,
+    "relativePath": "resources\\UI\\join_9.png"
+  },
+  "6c6d1c43-6208-46f6-9a62-1560b890e579": {
+    "asset": 1764843661103,
+    "meta": 1764851772315,
+    "relativePath": "resources\\UI\\join_youxia.png"
+  },
+  "54d389e4-f2a3-4cb0-b063-de842c8250ec": {
+    "asset": 1764843661108,
+    "meta": 1764851773431,
+    "relativePath": "resources\\UI\\public_ui.plist"
+  },
+  "366615ea-a8c2-4714-8495-6528829fef8c": {
+    "asset": 1764843661104,
+    "meta": 1764851772321,
+    "relativePath": "resources\\UI\\join_zuoxia.png"
+  },
+  "ec2a07d8-3efd-404a-bf18-4ce2a9dcda7f": {
+    "asset": 1764843661172,
+    "meta": 1764851772374,
+    "relativePath": "scripts\\data\\player.js"
+  },
+  "9ce034ef-b049-49b1-a2f3-2c396c7827df": {
+    "asset": 1764843661173,
+    "meta": 1764851772439,
+    "relativePath": "scripts\\data\\socket_ctr.js"
+  },
+  "7cd26c8c-3d74-4c8c-9aa7-cc7299ef0e0d": {
+    "asset": 1764843661106,
+    "meta": 1764851772323,
+    "relativePath": "resources\\UI\\lobby_pic_logo_xx.png"
+  },
+  "9023830e-856c-4dcc-8ec9-bdffb129e539": {
+    "asset": 1764843661106,
+    "meta": 1764851772326,
+    "relativePath": "resources\\UI\\male_landlord_left.png"
+  },
+  "34b696ca-dd22-4115-b134-cf3394d57f4c": {
+    "asset": 1764843661176,
+    "meta": 1764851772476,
+    "relativePath": "scripts\\gameScene\\gamebeforeUI.js"
+  },
+  "34877a2c-29ad-4f77-827e-136c7f8329ba": {
+    "asset": 1764843661105,
+    "meta": 1764851772328,
+    "relativePath": "resources\\UI\\loading_image.png"
+  },
+  "fc5fb2db-f8b1-46fa-b088-b75818912557": {
+    "asset": 1764843661176,
+    "meta": 1764851772614,
+    "relativePath": "scripts\\gameScene\\gameingUI.js"
+  },
+  "f9debd5c-5164-4873-9202-6fb517837bc9": {
+    "asset": 1764843661113,
+    "meta": 1764851773440,
+    "relativePath": "resources\\UI\\youqingTip.plist"
+  },
+  "cf22a7b3-d3fc-4369-a0b5-911ab19ffa70": {
+    "asset": 1764843661174,
+    "meta": 1764851772660,
+    "relativePath": "scripts\\gameScene\\gameScene.js"
+  },
+  "e1a3d6bf-a571-41ac-8449-e792f4814298": {
+    "asset": 1764843661178,
+    "meta": 1764851772661,
+    "relativePath": "scripts\\gameScene\\prefabs"
+  },
+  "3b4c795b-4bb9-479a-9230-0c0ca0a12b6c": {
+    "asset": 1764843661107,
+    "meta": 1764851772345,
+    "relativePath": "resources\\UI\\pm_ready.png"
+  },
+  "9eee76dd-0aa5-41fc-b5ef-dd7a8a0336bd": {
+    "asset": 1764843661179,
+    "meta": 1764851772680,
+    "relativePath": "scripts\\hallscene\\hallScene.js"
+  },
+  "c26e5829-2c18-41c3-9d93-6edfe3ba2789": {
+    "asset": 1764843661181,
+    "meta": 1764851772681,
+    "relativePath": "scripts\\hallscene\\prefabs_script"
+  },
+  "89096284-e5f8-4982-80ad-57537c7dcecd": {
+    "asset": 1764843661110,
+    "meta": 1764851772352,
+    "relativePath": "resources\\UI\\room_money_frame.png"
+  },
+  "dadec292-4c51-4334-b701-6cc3996c0001": {
+    "asset": 1764843661184,
+    "meta": 1764851772681,
+    "relativePath": "scripts\\lib\\socket-io.js"
+  },
+  "b05a6f20-48ea-415a-bf1d-76f4f4dc9a63": {
+    "asset": 1764843661185,
+    "meta": 1764851772707,
+    "relativePath": "scripts\\loginscene\\loginScene.js"
+  },
+  "62fccff5-5943-4a51-a469-83cd0d48e747": {
+    "asset": 1764851772716,
+    "meta": 1764851772718,
+    "relativePath": "scripts\\prefabs\\card.prefab"
+  },
+  "ff539d38-2932-40f6-84a0-8618722eceb9": {
+    "asset": 1764851772721,
+    "meta": 1764851772722,
+    "relativePath": "scripts\\prefabs\\join_bk.prefab"
+  },
+  "4c27b051-56da-4762-8ed2-dfd7df205412": {
+    "asset": 1764843661111,
+    "meta": 1764851772439,
+    "relativePath": "resources\\UI\\yonghuxieyi.png"
+  },
+  "d485ec82-b220-4b06-ac1e-0cced28d5421": {
+    "asset": 1764843661191,
+    "meta": 1764851772747,
+    "relativePath": "scripts\\util\\event_lister.js"
+  },
+  "a7b00965-17b9-415c-b18a-0d4c7673a6f6": {
+    "asset": 1764851772748,
+    "meta": 1764851772751,
+    "relativePath": "scripts\\prefabs\\creatroom_bg.prefab"
+  },
+  "173183ef-d4cc-442d-be9d-fa8fd21e8d2c": {
+    "asset": 1764843661192,
+    "meta": 1764851772766,
+    "relativePath": "scripts\\util\\waitnode.js"
+  },
+  "f6f21419-2191-4ea6-8c60-2988be26077c": {
+    "asset": 1764843661110,
+    "meta": 1764851772477,
+    "relativePath": "resources\\UI\\room_touxiang.png"
+  },
+  "0b8260aa-074b-4e36-b6ea-650e104bb5b2": {
+    "asset": 1764851772773,
+    "meta": 1764851772775,
+    "relativePath": "scripts\\prefabs\\player_node.prefab"
+  },
+  "a33770ea-005e-46e6-b859-8ea29b994663": {
+    "asset": 1764843661109,
+    "meta": 1764851772616,
+    "relativePath": "resources\\UI\\public_ui.png"
+  },
+  "cd0d2fd9-8a9e-4716-acd9-a9c1ddc90a34": {
+    "asset": 1764851772781,
+    "meta": 1764851772782,
+    "relativePath": "scripts\\prefabs\\wait_node.prefab"
+  },
+  "80e921f7-2ba9-4618-a6a4-a7b30830e708": {
+    "asset": 1764843661117,
+    "meta": 1764851772769,
+    "relativePath": "resources\\UI\\youqingTip.png"
+  },
+  "b00a4c2a-df75-4127-b2b6-5fa5b19c59cb": {
+    "asset": 1764843661118,
+    "meta": 1764851772796,
+    "relativePath": "resources\\UI\\yuanbaoIcon.png"
+  },
+  "d0f95501-a2d9-4836-a24b-57a886777122": {
+    "asset": 1764843661067,
+    "meta": 1764851772807,
+    "relativePath": "resources\\UI\\button\\btn_ traveler.png"
+  },
+  "40ce99a2-0922-48ea-b6d4-b2e1b7c45ff7": {
+    "asset": 1764843661068,
+    "meta": 1764851772811,
+    "relativePath": "resources\\UI\\button\\btn_bujiao.png"
+  },
+  "2f02030e-2e3b-4600-b44e-db2ace0d3629": {
+    "asset": 1764843661069,
+    "meta": 1764851772813,
+    "relativePath": "resources\\UI\\button\\btn_chupai.png"
+  },
+  "df3c42b1-9903-4c9d-a046-23456c2ecd5b": {
+    "asset": 1764843661070,
+    "meta": 1764851772816,
+    "relativePath": "resources\\UI\\button\\btn_tisji.png"
+  },
+  "bee5d208-011d-416a-8dce-cff306de87ef": {
+    "asset": 1764843661071,
+    "meta": 1764851772818,
+    "relativePath": "resources\\UI\\button\\btn_weixin.png"
+  },
+  "61d76624-86ec-4fbc-a39b-ddc186b18d4d": {
+    "asset": 1764843661072,
+    "meta": 1764851772832,
+    "relativePath": "resources\\UI\\button\\buqiangzhuang.png"
+  },
+  "c4daed37-e2ca-4d05-96d7-079208c18909": {
+    "asset": 1764843661073,
+    "meta": 1764851772842,
+    "relativePath": "resources\\UI\\button\\login.png"
+  },
+  "0df6f387-8c7f-4e76-82cf-a2e102c57d00": {
+    "asset": 1764843661078,
+    "meta": 1764851773488,
+    "relativePath": "resources\\UI\\card\\card.plist"
+  },
+  "1e6eb727-df11-4bef-8f6e-0e01e31cb886": {
+    "asset": 1764843661073,
+    "meta": 1764851772852,
+    "relativePath": "resources\\UI\\button\\clock.png"
+  },
+  "2afe8af3-f760-4e97-b09b-41f2920a82e1": {
+    "asset": 1764843661177,
+    "meta": 1764851772904,
+    "relativePath": "scripts\\gameScene\\prefabs\\card.js"
+  },
+  "aa64a319-8271-487c-bc76-2e68be95bc15": {
+    "asset": 1764843661178,
+    "meta": 1764851772933,
+    "relativePath": "scripts\\gameScene\\prefabs\\player_node.js"
+  },
+  "c40d6ace-1979-43c1-92ba-f1260c258d45": {
+    "asset": 1764843661076,
+    "meta": 1764851772854,
+    "relativePath": "resources\\UI\\button\\login_yk.png"
+  },
+  "e62f2d0d-2a15-4d3e-beda-cdb559871be4": {
+    "asset": 1764843661074,
+    "meta": 1764851772856,
+    "relativePath": "resources\\UI\\button\\login_btn_quickStart.png"
+  },
+  "e85c8c4f-56ec-4a5f-9cdd-c4b2757b5da1": {
+    "asset": 1764843661180,
+    "meta": 1764851772952,
+    "relativePath": "scripts\\hallscene\\prefabs_script\\creatRoom.js"
+  },
+  "9b5438be-aabd-4fc7-89df-49d07048971b": {
+    "asset": 1764843661180,
+    "meta": 1764851772968,
+    "relativePath": "scripts\\hallscene\\prefabs_script\\joinRoom.js"
+  },
+  "6a499af6-22cf-4881-85ed-6f858fb1c1e4": {
+    "asset": 1764843661076,
+    "meta": 1764851772857,
+    "relativePath": "resources\\UI\\button\\qiangzhuang.png"
+  },
+  "0e05af8f-40cf-4fb2-9ec5-a553fde15a0a": {
+    "asset": 1764843661077,
+    "meta": 1764851772881,
+    "relativePath": "resources\\UI\\button\\shiwan.png"
+  },
+  "e7730c82-5e6f-4456-948e-a8c731efca15": {
+    "asset": 1764843661090,
+    "meta": 1764851772883,
+    "relativePath": "resources\\UI\\headimage\\avatar_1.png"
+  },
+  "bf43eae8-bc01-4a02-83f7-dcb4df303555": {
+    "asset": 1764843661091,
+    "meta": 1764851772885,
+    "relativePath": "resources\\UI\\headimage\\avatar_2.png"
+  },
+  "55efafe5-9692-445e-b32f-70dbbe837752": {
+    "asset": 1764843661092,
+    "meta": 1764851772886,
+    "relativePath": "resources\\UI\\headimage\\avatar_4.png"
+  },
+  "0ba9ca5d-4e94-4247-9f32-0d1d9ca2bcd7": {
+    "asset": 1764843661163,
+    "meta": 1764851773322,
+    "relativePath": "resources\\sound\\woman_bu_jiao.ogg"
+  },
+  "4d337119-09a4-4d0d-933a-5fdcad66ce92": {
+    "asset": 1764843661161,
+    "meta": 1764851773325,
+    "relativePath": "resources\\sound\\man_san_dai_yi_dui.ogg"
+  },
+  "ff1bf053-cce7-41a3-8f43-654936118999": {
+    "asset": 1764843661162,
+    "meta": 1764851773327,
+    "relativePath": "resources\\sound\\start_a.ogg"
+  },
+  "35b436b2-298f-4615-9e30-7532f003e0d9": {
+    "asset": 1764843661163,
+    "meta": 1764851773332,
+    "relativePath": "resources\\sound\\woman_jiao_di_zhu.ogg"
+  },
+  "fba1a8d4-44a7-4b79-b13c-4f208b7f29b1": {
+    "asset": 1764843661091,
+    "meta": 1764851772934,
+    "relativePath": "resources\\UI\\headimage\\avatar_3.png"
+  },
+  "79f34301-a1ac-44a4-9bca-2e736b19c49f": {
+    "asset": 1764843661152,
+    "meta": 1764851773337,
+    "relativePath": "resources\\sound\\fapai.mp3"
+  },
+  "2b7b0bce-2a2c-49ac-937b-c7429a18704a": {
+    "asset": 1764843661154,
+    "meta": 1764851773339,
+    "relativePath": "resources\\sound\\fapai1.mp3"
+  },
+  "fd222f9f-66af-4de2-a9a9-725bd9cfd933": {
+    "asset": 1764843661152,
+    "meta": 1764851773340,
+    "relativePath": "resources\\sound\\duizi.mp3"
+  },
+  "6533952d-904d-4aa1-8663-3f08a976bf07": {
+    "asset": 1764843661161,
+    "meta": 1764851773343,
+    "relativePath": "resources\\sound\\start.mp3"
+  },
+  "02668fd5-730a-43af-ae4c-aa636b7aca4a": {
+    "asset": 1764843661094,
+    "meta": 1764851772987,
+    "relativePath": "resources\\UI\\headimage\\status_qiangdizhu_0.png"
+  },
+  "b233f2fb-7e3a-48e8-a062-faf02fb6c85b": {
+    "asset": 1764843661151,
+    "meta": 1764851773346,
+    "relativePath": "resources\\sound\\bg.mp3"
+  },
+  "4a4c60f9-7772-4721-a77c-de0125306748": {
+    "asset": 1764843661160,
+    "meta": 1764851773356,
+    "relativePath": "resources\\sound\\login_bg.ogg"
+  },
+  "065de19b-f1c7-4c46-9304-68a9905ff0c0": {
+    "asset": 1764843661093,
+    "meta": 1764851772990,
+    "relativePath": "resources\\UI\\headimage\\qiangdizhu_0.png"
+  },
+  "3524ea13-a92b-4ba9-9878-5752b64d4cc4": {
+    "asset": 1764843661092,
+    "meta": 1764851772996,
+    "relativePath": "resources\\UI\\headimage\\img_Card_dizhu.png"
+  },
+  "7fd8fc0e-12e6-4380-a78e-e1ab33929453": {
+    "asset": 1764843661084,
+    "meta": 1764851773003,
+    "relativePath": "resources\\UI\\card\\card.png"
+  }
+}
